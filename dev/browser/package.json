@@ -13,7 +13,7 @@
     "@upscalerjs/pixel-upsampler": "workspace:*",
     "seedrandom": "3.0.5",
     "upscaler": "workspace:*",
-    "vite": "^4.4.9"
+    "vite": "^6.4.2"
   },
   "dependencies": {
     "@tensorflow/tfjs": "~4.8.0",
